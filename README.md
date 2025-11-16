@@ -1,4 +1,4 @@
-Pharmacy Claim Fraud Detection
+****Pharmacy Claim Fraud Detection****
 
 This project focuses on detecting fraud in pharmacy claim datasets using machine learning–based anomaly detection techniques. Pharmacy fraud can occur in various forms such as billing for medicines not dispensed, 
 inflated costs, excessive refills, or falsified claims. Identifying such anomalies in large volumes of transactional health-care data is crucial for improving transparency, reducing financial loss, and supporting insurance providers.
